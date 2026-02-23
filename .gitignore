@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data Files (CSVs)
+# We exclude the entire data folder and any top-level CSVs
+data/
+*.csv
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
